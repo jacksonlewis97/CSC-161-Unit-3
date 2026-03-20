@@ -17,7 +17,7 @@ class Category(models.Model):
         return self.name
 
 # Product Model
-class PRoduct(models.Model):
+class Product(models.Model):
     category = models.ForeignKey(
         Category,
         related_name='products',
