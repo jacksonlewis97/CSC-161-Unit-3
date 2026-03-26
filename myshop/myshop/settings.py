@@ -133,3 +133,6 @@ MEDIA_ROOT = BASE_DIR / 'media'
 
 # Session Settings
 CART_SESSION_ID = 'cart'
+
+# Email
+EMAIL_BACKEND = 'django.core.mail.backends.console.EmailBackend'
