@@ -6,7 +6,8 @@ from django.urls import include, path
 urlpatterns = [
     path('admin/', admin.site.urls),
     path('cart/', include('cart.urls', namespace='cart')),
-    path('orders/',include('orders.urls', namespace='orders')),
+    path('orders/', include('orders.urls', namespace='orders')),
+    path('/paymnet/', include('payment.urls', namespace='payment')),
     path('', include('shop.urls', namespace='shop'))
 ]
 
