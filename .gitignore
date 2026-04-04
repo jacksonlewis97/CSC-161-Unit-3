@@ -223,3 +223,7 @@ __marimo__/
 
 # Static files
 myshop/static
+
+# Mac
+*.DS_Store
+
