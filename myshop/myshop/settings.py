@@ -42,6 +42,7 @@ INSTALLED_APPS = [
     'payment.apps.PaymentConfig',
     'shop.apps.ShopConfig',
     'orders.apps.OrdersConfig',
+    'coupons.apps.CouponsConfig',
 
 ]
 
